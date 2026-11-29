@@ -45,8 +45,14 @@ jobs:
           ruby-version: 3.4
           bundler-cache: true
 
-      - name: Build site
-        run: bundle exec jekyll b
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Install resume fonts
+        run: sudo apt-get install -y fontconfig fonts-liberation
+
+      - name: Build site and resume PDF
+        run: bash tools/resume/build.sh
         env:
           JEKYLL_ENV: "production"
 

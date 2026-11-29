@@ -1,0 +1,311 @@
+{
+  "name": "Gabriel A. Zantua",
+  "title": "BS Information Technology Student",
+  "focus": "Linux Systems | Computer Networking | Cybersecurity",
+  "website": "https://gabrielzantua.github.io",
+  "pdf_path": "/assets/resume/Gabriel_A_Zantua_Resume.pdf",
+  "summary": "BS Information Technology student at New Era University with hands-on experience in Linux system configuration and troubleshooting. Studies networking fundamentals and develops cybersecurity skills through authorized labs and CTFs, with academic project experience in web development and database integration.",
+  "contacts": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/gabrielzantua/"
+    },
+    {
+      "label": "TryHackMe",
+      "url": "https://tryhackme.com/p/pinggu0x"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:gabriel.zantua0x@gmail.com"
+    }
+  ],
+  "skills": [
+    {
+      "label": "Linux & Systems",
+      "description": "Linux command line, NixOS, system configuration, and troubleshooting"
+    },
+    {
+      "label": "Networking",
+      "description": "TCP/IP, Ethernet, ARP, DNS, DHCP, IPv4, subnetting, and introductory routing and switching"
+    },
+    {
+      "label": "Cybersecurity",
+      "description": "Linux enumeration, file permissions, and privilege escalation concepts in authorized labs and CTFs; web application security fundamentals"
+    },
+    {
+      "label": "Programming & Databases",
+      "description": "Python, Java (academic coursework), SQL, PostgreSQL and Supabase (academic project), HTML, CSS, and JavaScript"
+    },
+    {
+      "label": "Development Tools",
+      "description": "Git and GitHub"
+    }
+  ],
+  "education": {
+    "institution": "New Era University",
+    "degree": "Bachelor of Science in Information Technology",
+    "status": "Currently enrolled"
+  },
+  "references": "References available upon request.",
+  "projects": [
+    {
+      "title": "Personal Technical Portfolio",
+      "context": "Personal project",
+      "bullets": [
+        "Maintain a personal website with Linux walkthroughs, networking notes, and security write-ups."
+      ],
+      "links": [
+        {
+          "label": "Linux Agency",
+          "url": "/posts/Linux-Agency/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "Linux Privilege Escalation",
+          "url": "/posts/Linux-Privilege-Escalation/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "OverTheWire Bandit",
+          "url": "/posts/Bandit/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "Networking Notes",
+          "url": "/posts/Networking/",
+          "include_in_pdf": true
+        },
+        {
+          "label": "Source Repository",
+          "url": "https://github.com/gabrielzantua/gabrielzantua.github.io",
+          "include_in_pdf": true
+        }
+      ],
+      "include_in_pdf": true
+    },
+    {
+      "title": "Cybersecurity Labs & CTF Write-ups",
+      "context": "Authorized training environments | TryHackMe · OverTheWire · picoCTF · pwn.college",
+      "bullets": [
+        "Documented Linux enumeration, file permissions, sudo rules, and privilege escalation concepts in authorized TryHackMe labs.",
+        "Published walkthroughs for OverTheWire Bandit levels 0-12 and other CTF challenges."
+      ],
+      "links": [
+        {
+          "label": "pwn.college 7z",
+          "url": "/posts/7z/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "aa-exec",
+          "url": "/posts/aa-exec/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "ab",
+          "url": "/posts/ab/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "picoCTF Undo",
+          "url": "/posts/Undo/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "Intermediate Nmap",
+          "url": "/posts/Intermediate-Nmap/",
+          "include_in_pdf": false
+        },
+        {
+          "label": "Linux Privilege Escalation",
+          "url": "/posts/Linux-Privilege-Escalation/",
+          "include_in_pdf": true
+        },
+        {
+          "label": "OverTheWire Bandit",
+          "url": "/posts/Bandit/",
+          "include_in_pdf": true
+        }
+      ],
+      "include_in_pdf": true
+    },
+    {
+      "title": "HOPE Inc. ERP Web Application",
+      "context": "Academic group project | In development | Next.js, React, TypeScript, Supabase",
+      "bullets": [
+        "Configured the Supabase development connection and environment for the team's ERP web application.",
+        "Collaborated on an academic ERP project whose Sprint 1 scope includes user registration, account approval, role and permission management, and a protected dashboard."
+      ],
+      "links": [
+        {
+          "label": "HOPE Inc. ERP",
+          "url": "https://hope-erp-phi.vercel.app/",
+          "include_in_pdf": true
+        },
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/zurielzantua/Hope-Inc.-Midterm-Project",
+          "include_in_pdf": true
+        }
+      ],
+      "include_in_pdf": true
+    }
+  ],
+  "credentials": [
+    {
+      "id": "poctf-2026",
+      "category": "Cybersecurity Courses and Labs",
+      "title": "Pointer Overflow CTF 2026 - Participant + Solver",
+      "issuer": "University of Wisconsin-Stevens Point · Center for Cybersecurity Studies and Advanced Research",
+      "classification": "Cybersecurity competition achievement",
+      "issued": "November 24, 2026",
+      "expires": null,
+      "verification": "https://pointeroverflowctf.com/verify/POCTF-2026-02771",
+      "image": "/assets/img/certificates/pointer-overflow-ctf-2026-participant-solver.webp",
+      "alt": "Pointer Overflow CTF 2026 certificate recognizing Gabriel Zantua as a participant and solver, issued November 24, 2026",
+      "featured": true,
+      "pdf_order": 2
+    },
+    {
+      "id": "cisco-cybersecurity",
+      "category": "Cybersecurity Courses and Labs",
+      "title": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "classification": "Certificate of Course Completion",
+      "issued": "December 6, 2025",
+      "expires": null,
+      "verification": "https://www.credly.com/badges/a81bc9e1-18b7-4883-ba53-2db0dac1ef8b",
+      "image": "/assets/img/certificates/cisco-introduction-to-cybersecurity.webp",
+      "alt": "Certificate of Course Completion for Introduction to Cybersecurity, Cisco Networking Academy, issued December 6, 2025",
+      "featured": true,
+      "pdf_order": 3
+    },
+    {
+      "id": "thm-pre-security-legacy",
+      "category": "Cybersecurity Courses and Labs",
+      "title": "Pre Security Learning Path (Legacy)",
+      "issuer": "TryHackMe",
+      "classification": "Learning path completion",
+      "issued": "December 29, 2025",
+      "expires": null,
+      "verification": null,
+      "image": "/assets/img/certificates/thm-pre-security-legacy.webp",
+      "alt": "Certificate of Completion for the Pre Security Learning Path (Legacy), TryHackMe, dated December 29, 2025",
+      "featured": false,
+      "pdf_order": null
+    },
+    {
+      "id": "thm-advent",
+      "category": "Cybersecurity Courses and Labs",
+      "title": "Advent of Cyber 2025",
+      "issuer": "TryHackMe",
+      "classification": "Completion certificate, 24 challenges",
+      "issued": "December 31, 2025",
+      "expires": null,
+      "verification": null,
+      "image": "/assets/img/certificates/thm-advent-of-cyber-2025.webp",
+      "alt": "Certificate of Completion for Advent of Cyber 2025, TryHackMe, dated December 31, 2025",
+      "featured": false,
+      "pdf_order": null
+    },
+    {
+      "id": "oracle-oci",
+      "category": "Cloud and Infrastructure",
+      "title": "Oracle Cloud Infrastructure Certified Foundations Associate",
+      "issuer": "Oracle University",
+      "classification": "Oracle certification",
+      "issued": "November 23, 2026",
+      "expires": "November 23, 2028",
+      "verification": "https://catalog-education.oracle.com/pls/certview/sharebadge?id=1849E8DFF2E30815FA87EA2175CF171C305007C2A0F5EC899A27F3F0BF7FE935",
+      "image": "/assets/img/certificates/oracle-cloud-infrastructure-certified-foundations-associate.webp",
+      "alt": "Oracle Cloud Infrastructure Certified Foundations Associate certificate issued to Gabriel Zantua by Oracle University on November 23, 2026, valid through November 23, 2028",
+      "featured": true,
+      "pdf_order": 1,
+      "omit_pdf_classification": true
+    },
+    {
+      "id": "freecodecamp",
+      "category": "Development, Git, and Databases",
+      "title": "Responsive Web Design Developer Certification",
+      "issuer": "freeCodeCamp",
+      "classification": "Developer certification",
+      "issued": "October 26, 2025",
+      "expires": null,
+      "verification": "https://freecodecamp.org/certification/gabrielzantua/responsive-web-design",
+      "image": "/assets/img/certificates/freecodecamp-responsive-web-design.webp",
+      "alt": "Responsive Web Design Developer Certification from freeCodeCamp, dated October 26, 2025",
+      "featured": true,
+      "pdf_order": null
+    },
+    {
+      "id": "ibm-sql",
+      "category": "Development, Git, and Databases",
+      "title": "SQL and Relational Databases 101 (DB0101EN)",
+      "issuer": "Cognitive Class / IBM Skills Network",
+      "classification": "Course completion certificate with passing grade",
+      "issued": "November 2, 2026",
+      "expires": null,
+      "verification": "https://courses.cognitiveclass.ai/certificates/33cc8755b5d64f809b077120848e597c",
+      "image": "/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp",
+      "alt": "Course completion certificate for SQL and Relational Databases 101 (DB0101EN) from Cognitive Class and IBM Skills Network, dated November 2, 2026",
+      "featured": true,
+      "pdf_order": null
+    },
+    {
+      "id": "gitmastery",
+      "category": "Development, Git, and Databases",
+      "title": "Advanced Git Workflows",
+      "issuer": "GitMastery",
+      "classification": "Course certificate, 20 hands-on levels",
+      "issued": "November 6, 2026",
+      "expires": null,
+      "verification": null,
+      "image": "/assets/img/certificates/gitmastery-advanced-git-workflows.webp",
+      "alt": "Course certificate for Advanced Git Workflows from GitMastery, dated November 6, 2026",
+      "featured": false,
+      "pdf_order": null
+    },
+    {
+      "id": "cisco-introduction-to-data-science",
+      "category": "Data Science and AI",
+      "title": "Introduction to Data Science",
+      "issuer": "Cisco Networking Academy",
+      "classification": "Certificate of Course Completion",
+      "issued": "December 8, 2025",
+      "expires": null,
+      "verification": "https://www.credly.com/badges/f771146a-7d14-4184-8334-c748810589ca",
+      "image": "/assets/img/certificates/cisco-introduction-to-data-science.webp",
+      "alt": "Certificate of Course Completion for Introduction to Data Science, Cisco Networking Academy, issued December 8, 2025",
+      "featured": false,
+      "pdf_order": null
+    },
+    {
+      "id": "google-gemini-certified-student",
+      "category": "Data Science and AI",
+      "title": "Gemini Certified Student",
+      "issuer": "Google for Education",
+      "classification": "Student credential",
+      "issued": "January 24, 2026",
+      "expires": "January 24, 2029",
+      "verification": null,
+      "image": "/assets/img/certificates/google-gemini-certified-student.webp",
+      "alt": "Gemini Certified Student credential from Google for Education, issued January 24, 2026",
+      "featured": false,
+      "pdf_order": null
+    },
+    {
+      "id": "codeorg-hour-of-code",
+      "category": "Seminars and Introductory Training",
+      "title": "Hour of Code",
+      "issuer": "Code.org / Microsoft",
+      "classification": "Certificate of Completion",
+      "issued": null,
+      "expires": null,
+      "verification": null,
+      "image": "/assets/img/certificates/codeorg-hour-of-code.webp",
+      "alt": "Certificate of Completion for Hour of Code from Code.org and Microsoft",
+      "featured": false,
+      "pdf_order": null
+    }
+  ]
+}
