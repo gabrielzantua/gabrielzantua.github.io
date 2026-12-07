@@ -154,7 +154,7 @@
   "credentials": [
     {
       "id": "poctf-2026",
-      "category": "Cybersecurity Courses and Labs",
+      "category": "Capture The Flag (CTF) Events & Certificates",
       "title": "Pointer Overflow CTF 2026 - Participant + Solver",
       "issuer": "University of Wisconsin-Stevens Point · Center for Cybersecurity Studies and Advanced Research",
       "classification": "Cybersecurity competition achievement",
@@ -165,6 +165,20 @@
       "alt": "Pointer Overflow CTF 2026 certificate recognizing Gabriel Zantua as a participant and solver, issued November 24, 2026",
       "featured": true,
       "pdf_order": 2
+    },
+    {
+      "id": "tuctf-2026",
+      "category": "Capture The Flag (CTF) Events & Certificates",
+      "title": "TUCTF26 - Certificate of Completion",
+      "issuer": "TUCTF",
+      "classification": "Cybersecurity competition achievement",
+      "issued": "December 6, 2026",
+      "expires": null,
+      "verification": null,
+      "image": "/assets/img/certificates/tuctf26-certificate-of-completion.webp",
+      "alt": "TUCTF26 Certificate of Completion for Gabriel Zantua; cyb3rtux placed 97th overall and 55th in the University bracket, issued December 6, 2026",
+      "featured": false,
+      "pdf_order": null
     },
     {
       "id": "cisco-cybersecurity",
