@@ -266,6 +266,20 @@
       "pdf_order": null
     },
     {
+      "id": "oracle-ai-database",
+      "category": "Development, Git, and Databases",
+      "title": "Oracle AI Database Certified Foundations Associate",
+      "issuer": "Oracle University",
+      "classification": "Oracle certification",
+      "issued": "December 7, 2026",
+      "expires": "December 7, 2028",
+      "verification": "https://catalog-education.oracle.com/pls/certview/sharebadge?id=2CA38A9C165C7166590094D851F213533CBAD65A1A8B6C3D1782CE61C0D08A5A",
+      "image": "/assets/img/certificates/oracle-ai-database-certified-foundations-associate.webp",
+      "alt": "Oracle AI Database Certified Foundations Associate certificate issued to Gabriel Zantua by Oracle University on December 7, 2026, valid through December 7, 2028",
+      "featured": true,
+      "pdf_order": null
+    },
+    {
       "id": "gitmastery",
       "category": "Development, Git, and Databases",
       "title": "Advanced Git Workflows",
