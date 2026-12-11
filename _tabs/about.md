@@ -7,7 +7,7 @@ Hi, I'm a BSIT student and a self-taught Linux enthusiast with a growing interes
 
 I've spent a lot of time exploring different Linux distributions, experimenting with configurations, and figuring out how things work. Most of what I've learned comes from trying things myself, running into problems, and finding ways to solve them.
 
-Aside from Linux, I'm also learning cybersecurity through CTF challenges and hands-on labs, particularly Linux privilege escalation.
+Aside from Linux, I'm also learning cybersecurity through CTF competitions and hands-on labs. I've competed in Human vs Machine 01, TUCTF26, and Pointer Overflow CTF.
 
 This website is where I document my journey, CTF writeups, personal projects, and things I've learned along the way. It's mainly a place to keep track of my progress and share anything that others might find useful.
 
