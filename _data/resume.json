@@ -181,6 +181,20 @@
       "pdf_order": null
     },
     {
+      "id": "human-vs-machine-01",
+      "category": "Capture The Flag (CTF) Events & Certificates",
+      "title": "Human vs Machine 01 - Team Finisher",
+      "issuer": "OpenPandora Arena",
+      "classification": "Cybersecurity competition achievement",
+      "issued": "December 11, 2026",
+      "expires": null,
+      "verification": "https://tools.openpandora.tech/certificates.html",
+      "image": "/assets/img/certificates/human-vs-machine-01-certificate.webp",
+      "alt": "Human vs Machine 01 team finisher certificate for Gabriel Zantua; cyb3rtux placed 107th of 213 teams overall and 27th in the Pure Human division, solving 29 challenges; issued December 11, 2026",
+      "featured": true,
+      "pdf_order": null
+    },
+    {
       "id": "cisco-cybersecurity",
       "category": "Cybersecurity Courses and Labs",
       "title": "Introduction to Cybersecurity",
