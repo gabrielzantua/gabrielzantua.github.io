@@ -92,6 +92,13 @@ html {
   border-right: 1px solid var(--sidebar-border-color);
 }
 
+#sidebar #avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .home-collections {
   margin-top: 2rem;
 
