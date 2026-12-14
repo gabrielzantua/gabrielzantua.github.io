@@ -49,6 +49,26 @@
   "references": "References available upon request.",
   "projects": [
     {
+      "title": "Cybersecurity Homelab",
+      "context": "Personal project | NixOS · KVM · QEMU · libvirt · Debian · Kali Linux",
+      "bullets": [
+        "Built an isolated KVM and libvirt lab on NixOS with Debian and Kali Linux VMs, tested its network boundaries with positive and negative checks, and verified recovery from baseline snapshots."
+      ],
+      "links": [
+        {
+          "label": "Write-up",
+          "url": "/posts/cybersecurity-homelab/",
+          "include_in_pdf": true
+        },
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/gabrielzantua/cybersecurity-homelab",
+          "include_in_pdf": true
+        }
+      ],
+      "include_in_pdf": true
+    },
+    {
       "title": "Personal Technical Portfolio",
       "context": "Personal project",
       "bullets": [
@@ -81,7 +101,7 @@
           "include_in_pdf": true
         }
       ],
-      "include_in_pdf": true
+      "include_in_pdf": false
     },
     {
       "title": "Cybersecurity Labs & CTF Write-ups",
