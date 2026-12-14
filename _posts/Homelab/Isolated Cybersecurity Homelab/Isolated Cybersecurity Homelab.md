@@ -4,7 +4,11 @@ date: 2026-12-14 00:00:00 +0800
 categories: [Projects, Homelab]
 tags: [linux, networking, nixos, kvm, libvirt, homelab]
 permalink: /posts/cybersecurity-homelab/
-description: "A KVM and libvirt lab on NixOS with a Debian server, a Kali workstation, an isolated network, baseline snapshots and documented validation."
+description: "A Debian server and a Kali workstation on an isolated, tested virtual network, with documented validation and recovery."
+pin: true
+image:
+  path: https://gabrielzantua.github.io/assets/img/obsidian/homelab/Isolated%20Cybersecurity%20Homelab/homelab-design.png
+  alt: "Design of the lab: Debian and Kali VMs on a dedicated bridge, with the host firewall and forwarding disabled and no route to the home network"
 mermaid: true
 ---
 
