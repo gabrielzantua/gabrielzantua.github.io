@@ -8,7 +8,7 @@ description: "A KVM and libvirt lab on NixOS with a Debian server, a Kali workst
 mermaid: true
 ---
 
-I built an isolated virtualization lab on my NixOS desktop for later Linux and security exercises. It has a Debian 13 server and a Kali Linux workstation on a dedicated libvirt network. This article covers the design decisions, the problems I solved and what my tests do and do not show. The full step-by-step walkthrough, with commands and screenshots, is in the [GitHub repository](https://github.com/gabrielzantua/cybersecurity-homelab).
+I built an isolated virtualization lab on my NixOS desktop for later Linux and security exercises. It has a Debian 13 server and a Kali Linux workstation on a dedicated libvirt network. This article covers the design decisions, the problems I solved and what my tests do and do not show. The full step-by-step [implementation walkthrough]({{ site.baseurl }}/posts/homelab-implementation-walkthrough/), with commands and screenshots, is on this site, and the configuration and validation matrix are in the [GitHub repository](https://github.com/gabrielzantua/cybersecurity-homelab).
 
 The project ends with provisioning, network validation, baseline snapshots and a tested restore. The security exercises that will run on the lab are documented separately.
 
