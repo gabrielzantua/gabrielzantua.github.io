@@ -1,7 +1,7 @@
 ---
 title: "Building an Isolated Cybersecurity Homelab on NixOS"
 date: 2026-12-14 00:00:00 +0800
-categories: [Projects]
+categories: [Projects, Homelab]
 tags: [linux, networking, nixos, kvm, libvirt, homelab]
 permalink: /posts/cybersecurity-homelab/
 description: "A KVM and libvirt lab on NixOS with a Debian server, a Kali workstation, an isolated network, baseline snapshots and documented validation."
@@ -45,7 +45,7 @@ I put the libvirt, QEMU, firewall and group settings in one NixOS module, [`virt
 
 I verified the Debian ISO against its signed checksum list, using the signing key fingerprint from debian.org. I installed Debian over libvirt's temporary NAT network, because the installer needs a package mirror. I imported the official Kali image directly onto `lab01`, because it ships with a published default password that I changed on first login. I then moved Debian to `lab01`, stopped the NAT network and reset IPv4 forwarding.
 
-![IPv4 forwarding changed from 0 to 1 when the NAT network started]({{ site.baseurl }}/assets/homelab/11-nat-forwarding-before-after.png)
+![IPv4 forwarding changed from 0 to 1 when the NAT network started](11-nat-forwarding-before-after.png)
 
 Starting libvirt's NAT network set `net.ipv4.ip_forward` to 1 for the whole host, and libvirt did not set it back when the network stopped. I now record the value before and after, and I treat 0 as a precondition for the isolation tests. NAT served only the installation. I do not treat it as an isolation boundary: a NAT guest can still reach the host and any network the host can route to.
 
@@ -55,27 +55,27 @@ Both VMs use qcow2 disks in a directory pool. Debian has an 8 GiB virtual disk a
 
 For every test that should fail, I ran a matching test that should succeed, and I wrote the expected result before running it. The complete matrix is in the repository. These are the results that matter most.
 
-![Kali pinging Debian and connecting to its SSH port]({{ site.baseurl }}/assets/homelab/76-positive-kali.png)
+![Kali pinging Debian and connecting to its SSH port](76-positive-kali.png)
 
 The positive controls passed: the VMs reached each other, and the host reached Debian over SSH.
 
-![Connections from Kali to the host time out]({{ site.baseurl }}/assets/homelab/x12-negative-host-services.png)
+![Connections from Kali to the host time out](x12-negative-host-services.png)
 
 Connections from Kali to the host timed out. I used a throwaway listener on TCP 1750, a port the host's normal firewall already allows from other networks, so the timeout cannot be explained by the ordinary firewall. The host reached the same listener locally.
 
-![Host firewall rules, libvirt reject rules, br_netfilter and forwarding settings]({{ site.baseurl }}/assets/homelab/x15b-forwarding-and-bridge-netfilter.png)
+![Host firewall rules, libvirt reject rules, br_netfilter and forwarding settings](x15b-forwarding-and-bridge-netfilter.png)
 
 The firewall output shows the lab rules at the top of the chain, libvirt's reject rules for forwarding, `br_netfilter` not loaded and forwarding at 0.
 
-![The lab DNS configuration and the order of the host firewall chains]({{ site.baseurl }}/assets/homelab/dns-firewall-config-orca.png)
+![The lab DNS configuration and the order of the host firewall chains](dns-firewall-config-orca.png)
 
 The lab's dnsmasq has `no-resolv`, so it has no upstream resolver. It answered `10.77.100.89` for `lab01-target` and `REFUSED` for `debian.org`. The libvirt `LIBVIRT_INP` chain, which accepts DNS and DHCP from the bridge, comes before the NixOS firewall in `INPUT`. That explains why my own DHCP and DNS accept rules show zero matches.
 
-![Pinging a documentation address through a temporary route gets no reply]({{ site.baseurl }}/assets/homelab/forwarding-enforcement-test-orca.png)
+![Pinging a documentation address through a temporary route gets no reply](forwarding-enforcement-test-orca.png)
 
 I also added a temporary route in Kali for one address. The ping received no reply, and I removed the route afterwards. This result is weaker than it looks. The address (`192.0.2.1`) is reserved for documentation, so no router would forward it anyway, and I did not capture packets to see where they stopped.
 
-![Network state, firewall rules and connection checks after a host reboot]({{ site.baseurl }}/assets/homelab/reboot-persistence-orca.png)
+![Network state, firewall rules and connection checks after a host reboot](reboot-persistence-orca.png)
 
 After a host reboot, `lab01` stayed off until I started it, the firewall rules were still present and forwarding was still 0.
 
@@ -83,7 +83,7 @@ After a host reboot, `lab01` stayed off until I started it, the firewall rules w
 
 I took a `clean-baseline` snapshot of each VM. To test recovery, I created a file in Debian after the snapshot, restored the snapshot and checked that the file was gone. I repeated the test on Kali after saving its running state, so that I could return to my session afterwards.
 
-![A file created after the snapshot is gone after the restore]({{ site.baseurl }}/assets/homelab/83-revert-test-file-gone.png)
+![A file created after the snapshot is gone after the restore](83-revert-test-file-gone.png)
 
 Snapshots are not backups. They live in the same qcow2 file as the disk, and they keep old blocks, so the physical file can grow beyond the guest-visible capacity. Managed-save images are also extra data on the same filesystem: free space fell from 23 GB to 21 GB when I saved both running VMs before the reboot test.
 
