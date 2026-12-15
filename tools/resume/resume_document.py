@@ -2,6 +2,7 @@
 
 from functools import partial
 from html import escape
+from io import BytesIO
 from pathlib import Path
 from subprocess import check_output
 from urllib.parse import urljoin
@@ -13,7 +14,8 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
-from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate
+from reportlab.platypus import HRFlowable, Image, KeepTogether, Paragraph, SimpleDocTemplate, Table, TableStyle
+from PIL import Image as PilImage
 
 
 def render(resume, output, page_size=A4):
@@ -57,15 +59,31 @@ def render(resume, output, page_size=A4):
     def link(label, url):
         return f'<link href="{escape(urljoin(resume["website"], url), quote=True)}"><u>{escape(label)}</u></link>'
 
-    add(escape(resume["name"]), name)
-    add(escape(resume["title"]), role)
     contacts = {item["label"]: item["url"] for item in resume["contacts"]}
     email = contacts["Email"]
     github = contacts["GitHub"]
     website = resume["website"]
-    add("  |  ".join([link(email.removeprefix("mailto:"), email),
-                      link(github.removeprefix("https://").rstrip("/"), github),
-                      link(website.removeprefix("https://"), website)]), detail)
+    header = [Paragraph(escape(resume["name"]), name), Paragraph(escape(resume["title"]), role),
+              Paragraph("  |  ".join([link(email.removeprefix("mailto:"), email),
+                                      link(github.removeprefix("https://").rstrip("/"), github),
+                                      link(website.removeprefix("https://"), website)]), detail)]
+    photo_path = Path(__file__).resolve().parents[2] / "assets" / "img" / "avatar.jpg"
+    with PilImage.open(photo_path) as source:
+        side = min(source.size)
+        left, top = (source.width - side) // 2, (source.height - side) // 2
+        square = source.convert("RGB").crop((left, top, left + side, top + side))
+    photo_data = BytesIO()
+    square.save(photo_data, "JPEG", quality=92)
+    photo_data.seek(0)
+    photo_size = 23 * mm
+    photo = Image(photo_data, width=photo_size, height=photo_size)
+    header_table = Table([[header, photo]],
+                         colWidths=[page_size[0] - 34 * mm - 12 - photo_size - 4 * mm, photo_size + 4 * mm])
+    header_table.setStyle(TableStyle([
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("ALIGN", (1, 0), (1, 0), "RIGHT"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+        ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 0)]))
+    blocks.append(header_table)
 
     section("Summary")
     add(escape(resume["summary"]))
