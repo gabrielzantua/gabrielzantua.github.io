@@ -26,6 +26,8 @@ credentials. Use `null` for archive-only credentials in the PDF selection.
 Leave unknown issue dates and optional expiration or verification fields null.
 Keep credential IDs stable and provide descriptive alternative text for images.
 
+The `ctf_achievements` block feeds the CTF section on the web and in the PDF; each item's `credential_id` links to its certificate card in the archive, so keep those IDs matching.
+
 All projects appear on the web. Set `include_in_pdf` on a project and on any
 of its evidence links to control PDF inclusion. Root-relative evidence links
 are resolved against the public website for PDF readers. Keep the PDF template

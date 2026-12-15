@@ -338,6 +338,14 @@ resume_navigation: true
 <h3 class="resume-education-title">{{ resume.education.institution | escape }}</h3>
 <p><strong>{{ resume.education.degree | escape }}</strong><br>{{ resume.education.status | escape }}</p>
 
+<h2 id="ctf-achievements">{{ resume.ctf_achievements.heading | escape }}</h2>
+<ul class="resume-project-list">
+{% for item in resume.ctf_achievements.items %}
+<li><strong>{{ item.title | escape }}:</strong> {{ item.result | escape }} <a href="#credential-{{ item.credential_id }}">Certificate</a>{% if item.verification %} | <a href="{{ item.verification | escape }}">Verify</a>{% endif %}</li>
+{% endfor %}
+</ul>
+<p class="resume-note">{{ resume.ctf_achievements.note | escape }}</p>
+
 <h2 id="credentials">Certifications, Courses &amp; Training</h2>
 <h3>Featured Credentials</h3>
 <div class="resume-featured-grid">

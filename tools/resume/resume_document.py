@@ -116,7 +116,16 @@ def render(resume, output, page_size=A4):
         if height <= 100:
             blocks[start:] = [KeepTogether(entry)]
 
-    section("Certifications & Achievements")
+    achievements = resume["ctf_achievements"]
+    section(achievements["heading"])
+    for item in achievements["items"]:
+        links = [link("Certificate", f'/resume/#credential-{item["credential_id"]}')]
+        if item.get("verification"):
+            links.append(link("Verify", item["verification"]))
+        add(f'<b>{escape(item["title"])}</b>: {escape(item["result"])} ' + " | ".join(links), credential_line)
+    add(escape(achievements["note"]), detail)
+
+    section("Certifications")
     selected = (item for item in resume["credentials"] if item.get("pdf_order") is not None)
     for item in sorted(selected, key=lambda item: item["pdf_order"]):
         title = link(item["title"], item["verification"]) if item.get("verification") else escape(item["title"])

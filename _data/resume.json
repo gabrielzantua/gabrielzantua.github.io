@@ -154,6 +154,27 @@
       "include_in_pdf": true
     },
     {
+      "title": "NEU Library Management System",
+      "context": "Academic project | HTML, CSS, JavaScript",
+      "bullets": [
+        "Developed an academic front-end prototype for book inventory, student records, borrowing, returns, and overdue fines.",
+        "Library records are held in browser memory and reset on refresh; the prototype has no database or server."
+      ],
+      "links": [
+        {
+          "label": "Live Website",
+          "url": "https://gabrielzantua.github.io/neu-library-management-system/",
+          "include_in_pdf": true
+        },
+        {
+          "label": "GitHub Repository",
+          "url": "https://github.com/gabrielzantua/neu-library-management-system",
+          "include_in_pdf": true
+        }
+      ],
+      "include_in_pdf": true
+    },
+    {
       "title": "HOPE Inc. ERP Web Application",
       "context": "Academic group project | Completed | Next.js, React, TypeScript, Supabase",
       "bullets": [
@@ -175,6 +196,30 @@
       "include_in_pdf": true
     }
   ],
+  "ctf_achievements": {
+    "heading": "Capture The Flag (CTF) Achievements",
+    "note": "Write-ups for these three competitions are being prepared.",
+    "items": [
+      {
+        "title": "Human vs Machine 01 (2026)",
+        "credential_id": "human-vs-machine-01",
+        "verification": "https://tools.openpandora.tech/certificates.html",
+        "result": "Team Finisher. cyb3rtux placed 107th out of 213 teams overall, 27th in the Pure Human division, and solved 29 challenges."
+      },
+      {
+        "title": "TUCTF26 (2026)",
+        "credential_id": "tuctf-2026",
+        "verification": null,
+        "result": "cyb3rtux placed 97th overall and 55th in the University bracket."
+      },
+      {
+        "title": "Pointer Overflow CTF (2026)",
+        "credential_id": "poctf-2026",
+        "verification": "https://pointeroverflowctf.com/verify/POCTF-2026-02771",
+        "result": "Participant and Solver."
+      }
+    ]
+  },
   "credentials": [
     {
       "id": "poctf-2026",
@@ -187,8 +232,8 @@
       "verification": "https://pointeroverflowctf.com/verify/POCTF-2026-02771",
       "image": "/assets/img/certificates/pointer-overflow-ctf-2026-participant-solver.webp",
       "alt": "Pointer Overflow CTF 2026 certificate recognizing Gabriel Zantua as a participant and solver, issued November 24, 2026",
-      "featured": true,
-      "pdf_order": 2
+      "featured": false,
+      "pdf_order": null
     },
     {
       "id": "tuctf-2026",
@@ -215,7 +260,7 @@
       "verification": "https://tools.openpandora.tech/certificates.html",
       "image": "/assets/img/certificates/human-vs-machine-01-certificate.webp",
       "alt": "Human vs Machine 01 team finisher certificate for Gabriel Zantua; cyb3rtux placed 107th of 213 teams overall and 27th in the Pure Human division, solving 29 challenges; issued December 11, 2026",
-      "featured": true,
+      "featured": false,
       "pdf_order": null
     },
     {
@@ -230,7 +275,7 @@
       "image": "/assets/img/certificates/cisco-introduction-to-cybersecurity.webp",
       "alt": "Certificate of Course Completion for Introduction to Cybersecurity, Cisco Networking Academy, issued December 6, 2025",
       "featured": true,
-      "pdf_order": 3
+      "pdf_order": 2
     },
     {
       "id": "thm-pre-security-legacy",
