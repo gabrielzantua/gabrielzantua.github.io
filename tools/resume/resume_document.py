@@ -75,7 +75,7 @@ def render(resume, output, page_size=A4):
     photo_data = BytesIO()
     square.save(photo_data, "JPEG", quality=92)
     photo_data.seek(0)
-    photo_size = 23 * mm
+    photo_size = 30 * mm
     photo = Image(photo_data, width=photo_size, height=photo_size)
     header_table = Table([[header, photo]],
                          colWidths=[page_size[0] - 34 * mm - 12 - photo_size - 4 * mm, photo_size + 4 * mm])
@@ -131,7 +131,7 @@ def render(resume, output, page_size=A4):
 
     document = SimpleDocTemplate(
         str(output), pagesize=page_size, leftMargin=17 * mm, rightMargin=17 * mm,
-        topMargin=17 * mm, bottomMargin=17 * mm, title=f'{resume["name"]} - Resume',
+        topMargin=11 * mm, bottomMargin=14 * mm, title=f'{resume["name"]} - Resume',
         author=resume["name"], subject="Information technology resume",
         creator="", producer="",
     )
