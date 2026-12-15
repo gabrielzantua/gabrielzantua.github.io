@@ -155,10 +155,10 @@
     },
     {
       "title": "HOPE Inc. ERP Web Application",
-      "context": "Academic group project | In development | Next.js, React, TypeScript, Supabase",
+      "context": "Academic group project | Completed | Next.js, React, TypeScript, Supabase",
       "bullets": [
         "Configured the Supabase development connection and environment for the team's ERP web application.",
-        "Collaborated on an academic ERP project whose Sprint 1 scope includes user registration, account approval, role and permission management, and a protected dashboard."
+        "Collaborated on a completed academic ERP web application covering customers, products, human resources, sales, reports, and user management with role-based access and account approval."
       ],
       "links": [
         {
